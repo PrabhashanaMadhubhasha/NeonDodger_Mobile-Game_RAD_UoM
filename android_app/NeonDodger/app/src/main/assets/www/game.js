@@ -198,7 +198,7 @@
     state = STATE.OVER;
     const isNewBest = score > best;
     if (isNewBest) { best = score; saveBest(best); }
-    finalScoreEl.textContent = String(score);
+    finalScoreEl.textContent = String(Math.ceil(score));
     bestEl.textContent = "Best: " + best;
     if (isNewBest) showOverlay(newBestEl); else hideOverlay(newBestEl);
     showOverlay(gameoverScreen);
@@ -276,7 +276,7 @@
 
     if (shakeAmount > 0) shakeAmount = Math.max(0, shakeAmount - dt * 0.05);
 
-    scoreEl.textContent = String(Math.floor(score));
+    scoreEl.textContent = String(Math.ceil(score));
   }
 
   // ---------- Render ----------
