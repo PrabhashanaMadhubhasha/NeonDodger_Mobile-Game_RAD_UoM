@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.NeonDodger" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/neon_bg</item>
+        <item name="android:statusBarColor">@color/neon_bg</item>
+        <item name="android:navigationBarColor">@color/neon_bg</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+</resources>

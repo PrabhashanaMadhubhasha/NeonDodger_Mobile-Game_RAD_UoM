@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Neon Dodger</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-root">
+    <canvas id="game-canvas"></canvas>
+
+    <div id="hud">
+      <div id="score">0</div>
+      <div id="best">Best: 0</div>
+      <button id="pause-btn" aria-label="Pause">❚❚</button>
+    </div>
+
+    <div id="start-screen" class="overlay">
+      <div class="logo">NEON<br>DODGER</div>
+      <p class="hint">Swipe or drag to steer. Dodge the shards.<br>Grab the orbs.</p>
+      <button id="play-btn" class="cta">TAP TO PLAY</button>
+      <p class="subhint">Arrow keys / A&#8209;D also work on desktop</p>
+    </div>
+
+    <div id="pause-screen" class="overlay hidden">
+      <div class="paused-label">PAUSED</div>
+      <button id="resume-btn" class="cta">RESUME</button>
+    </div>
+
+    <div id="gameover-screen" class="overlay hidden">
+      <div class="over-label">RUN OVER</div>
+      <div id="final-score">0</div>
+      <div id="new-best" class="new-best hidden">NEW BEST!</div>
+      <button id="retry-btn" class="cta">PLAY AGAIN</button>
+    </div>
+  </div>
+
+<script src="game.js"></script>
+</body>
+</html>
